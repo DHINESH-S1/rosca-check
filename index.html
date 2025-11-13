@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROSCA Collective | Rotational Savings Reimagined</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-yH4Yv1a3I9pnGS8hi2+97wXNOBbI6wAOyEFr0lMSF+GDZCBoBPXaGNsq4CPGK/c/pX9nuS+wxYDj2GtuN2zYKw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+    <header class="top-bar">
+        <div class="container top-bar__content">
+            <p><i class="fas fa-shield"></i> Trusted by 120+ community finance groups worldwide</p>
+            <div class="top-bar__cta">
+                <a href="tel:+11234567890"><i class="fas fa-phone"></i> +1 (123) 456-7890</a>
+                <a href="mailto:hello@roscacollective.com"><i class="fas fa-envelope"></i> hello@roscacollective.com</a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container navbar__content">
+            <a href="index.html" class="brand">
+                <span class="brand__icon"><i class="fas fa-circle-nodes"></i></span>
+                <span class="brand__name">ROSCA Collective</span>
+            </a>
+            <button class="navbar__toggle" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar__links" id="navMenu">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                <li><a class="nav-link" href="groups.html">Groups</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link nav-link--cta" id="loginBtn" href="auth.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero__overlay"></div>
+            <div class="container hero__content">
+                <div class="hero__text">
+                    <span class="badge">Empowering Community Finance</span>
+                    <h1>Build wealth together with transparent rotational savings.</h1>
+                    <p>Launch digital savings circles, automate contributions, and give your members real-time visibility into every rotation. Built for credit unions, microfinance teams, and community leaders.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="auth.html">Start Your First Circle</a>
+                        <a class="btn btn--ghost" href="about.html">See How ROSCA Works</a>
+                    </div>
+                    <div class="hero__trust">
+                        <div class="hero__avatars">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=60&q=80" alt="Member">
+                            <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=60&q=80" alt="Member">
+                            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=60&q=80" alt="Member">
+                            <span>+2k active savers</span>
+                        </div>
+                        <p><i class="fas fa-star"></i> 4.9/5 satisfaction score • 18 payouts processed daily</p>
+                    </div>
+                </div>
+                <div class="hero__card">
+                    <div class="hero-card__header">
+                        <span class="hero-card__label">Live Group Snapshot</span>
+                        <i class="fas fa-signal"></i>
+                    </div>
+                    <div class="hero-card__body">
+                        <div class="hero-card__group">
+                            <h3>Msingi Empowerment Circle</h3>
+                            <p>Weekly contributions • 12 members</p>
+                        </div>
+                        <div class="hero-card__stats">
+                            <div>
+                                <span class="stat-label">Current pool</span>
+                                <span class="stat-value">₹4,800</span>
+                            </div>
+                            <div>
+                                <span class="stat-label">Next payout</span>
+                                <span class="stat-value">Mar 28</span>
+                            </div>
+                        </div>
+                        <div class="hero-card__progress">
+                            <div class="progress">
+                                <div class="progress__fill" style="width: 66%"></div>
+                            </div>
+                            <span>8 of 12 rotations complete</span>
+                        </div>
+                        <ul class="hero-card__members">
+                            <li class="member-item">
+                                <div>
+                                    <strong>Amelia Stone</strong>
+                                    <small>Paid • Mar 07</small>
+                                </div>
+                                <span class="status status--success">Cleared</span>
+                            </li>
+                            <li class="member-item">
+                                <div>
+                                    <strong>James Kariuki</strong>
+                                    <small>Due • Today</small>
+                                </div>
+                                <span class="status status--warning">Pending</span>
+                            </li>
+                            <li class="member-item">
+                                <div>
+                                    <strong>Yara Chen</strong>
+                                    <small>Payout • Next</small>
+                                </div>
+                                <span class="status status--info">Scheduled</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="hero-card__footer">
+                        <a href="dashboard.html">View full dashboard <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="partners">
+            <div class="container partners__content">
+                <span class="partners__label">Trusted by modern cooperatives</span>
+                <div class="partners__logos">
+                    <img src="https://dummyimage.com/120x40/0f172a/fff&text=Coop+Bank" alt="Coop Bank">
+                    <img src="https://dummyimage.com/120x40/0f172a/fff&text=Unity+Fund" alt="Unity Fund">
+                    <img src="https://dummyimage.com/120x40/0f172a/fff&text=Circles" alt="Circles">
+                    <img src="https://dummyimage.com/120x40/0f172a/fff&text=Impact+Hub" alt="Impact Hub">
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--light" id="features">
+            <div class="container">
+                <div class="section__header">
+                    <span class="badge badge--soft">All-in-one Platform</span>
+                    <h2>Professional tooling for community-led finance.</h2>
+                    <p>Digitize your ROSCA journey from onboarding to payouts with finance-grade transparency and accountability.</p>
+                </div>
+                <div class="grid grid--features">
+                    <article class="feature-card">
+                        <span class="feature-card__icon"><i class="fas fa-user-group"></i></span>
+                        <h3>Smart Member Management</h3>
+                        <p>Invite members, assign rotation order, and automate reminders via email and SMS.</p>
+                        <a href="groups.html" class="feature-card__link">Explore group tools <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-card__icon"><i class="fas fa-money-bill-transfer"></i></span>
+                        <h3>Automated Contributions</h3>
+                        <p>Track deposits, flag late payments, and reconcile collections with real-time dashboards.</p>
+                        <a href="dashboard.html" class="feature-card__link">See dashboards <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-card__icon"><i class="fas fa-gear"></i></span>
+                        <h3>Custom Rotation Rules</h3>
+                        <p>Adapt to your community: weekly, biweekly, or monthly cycles with configurable pool sizes.</p>
+                        <a href="about.html" class="feature-card__link">Learn about ROSCA <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-card__icon"><i class="fas fa-shield-check"></i></span>
+                        <h3>Audit-Ready Transparency</h3>
+                        <p>Generate statements, track payout history, and give members full visibility into rotation health.</p>
+                        <a href="auth.html" class="feature-card__link">Request a demo <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="insights">
+            <div class="container grid grid--split">
+                <div class="media-card">
+                    <img src="https://images.unsplash.com/photo-1483478550801-ceba5fe50e8e?auto=format&fit=crop&w=720&q=80" alt="Team meeting">
+                    <div class="media-card__overlay">
+                        <span>Case Study • Nairobi</span>
+                        <h3>“We reduced payout delays by 78% within the first month.”</h3>
+                        <p>Mwangaza Women Cooperative digitized their savings round with ROSCA Collective and accelerated investment access.</p>
+                        <a href="about.html" class="btn btn--light">Read full story</a>
+                    </div>
+                </div>
+                <div class="insights">
+                    <h2>Insights for coordinators</h2>
+                    <ul class="insights__list">
+                        <li>
+                            <span class="insights__icon"><i class="fas fa-chart-pie"></i></span>
+                            <div>
+                                <h4>Contribution analytics</h4>
+                                <p>Spot trends with predictive insights and proactive alerts for at-risk cycles.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="insights__icon"><i class="fas fa-comments"></i></span>
+                            <div>
+                                <h4>Member engagement</h4>
+                                <p>Share updates, documents, and payout confirmations with built-in messaging.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="insights__icon"><i class="fas fa-lock"></i></span>
+                            <div>
+                                <h4>Secure record keeping</h4>
+                                <p>Bank-level encryption for member data and ledger history across every cycle.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="insights__cta">
+                        <a href="auth.html" class="btn btn--primary">Launch your pilot</a>
+                        <a href="dashboard.html" class="btn btn--ghost">Preview analytics</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--light" id="testimonials">
+            <div class="container">
+                <div class="section__header">
+                    <span class="badge badge--soft">Community Voices</span>
+                    <h2>Coordinators and treasurers love the peace of mind.</h2>
+                </div>
+                <div class="grid grid--testimonials">
+                    <blockquote class="testimonial">
+                        <p>“ROSCA Collective gave us professional-grade controls without losing our community roots. Every member knows exactly where the funds are.”</p>
+                        <footer>
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=64&q=80" alt="Client">
+                            <div>
+                                <strong>Nia Boateng</strong>
+                                <span>Program Director, Umoja Credit Union</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+                    <blockquote class="testimonial">
+                        <p>“We saved hours each week reconciling records. Automated reminders and payout confirmations transformed member trust.”</p>
+                        <footer>
+                            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=64&q=80" alt="Client">
+                            <div>
+                                <strong>Lucia Fernández</strong>
+                                <span>Treasurer, Circulo Esperanza</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+                    <blockquote class="testimonial">
+                        <p>“The analytics helped us scale from one circle to six in under a year. Our members now reinvest faster than ever.”</p>
+                        <footer>
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=64&q=80" alt="Client">
+                            <div>
+                                <strong>Samuel Okoro</strong>
+                                <span>Founder, Thrive Community Fund</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container cta__content">
+                <div>
+                    <h2>Ready to elevate your savings circle?</h2>
+                    <p>Get a guided onboarding, migrate existing records, and go live in under a week with our community success team.</p>
+                </div>
+                <div class="cta__actions">
+                    <a href="auth.html" class="btn btn--light">Schedule a walkthrough</a>
+                    <a href="dashboard.html" class="btn btn--primary">Access demo dashboard</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__brand">
+                <a href="index.html" class="brand">
+                    <span class="brand__icon"><i class="fas fa-circle-nodes"></i></span>
+                    <span class="brand__name">ROSCA Collective</span>
+                </a>
+                <p>Digitizing rotational savings with trust, transparency, and timeless community principles.</p>
+            </div>
+            <div class="footer__links">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="dashboard.html">Coordinator Dashboard</a></li>
+                    <li><a href="groups.html">Member Experience</a></li>
+                    <li><a href="about.html#faqs">Frequently Asked Questions</a></li>
+                    <li><a href="auth.html">Request a Demo</a></li>
+                </ul>
+            </div>
+            <div class="footer__links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="about.html#resources">Learning Hub</a></li>
+                    <li><a href="#features">Feature Overview</a></li>
+                    <li><a href="#insights">Coordinator Insights</a></li>
+                    <li><a href="mailto:support@roscacollective.com">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer__newsletter">
+                <h4>Stay informed</h4>
+                <p>Monthly guides, success stories, and product updates.</p>
+                <form class="newsletter" id="newsletterForm">
+                    <input type="email" placeholder="you@email.com" required>
+                    <button type="submit" class="btn btn--primary">Join the list</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container footer__bottom-content">
+                <p>&copy; <span id="copyrightYear"></span> ROSCA Collective. All rights reserved.</p>
+                <div class="footer__social">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

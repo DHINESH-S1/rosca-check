@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groups Directory | ROSCA Collective</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-yH4Yv1a3I9pnGS8hi2+97wXNOBbI6wAOyEFr0lMSF+GDZCBoBPXaGNsq4CPGK/c/pX9nuS+wxYDj2GtuN2zYKw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="groups">
+    <header class="top-bar">
+        <div class="container top-bar__content">
+            <p><i class="fas fa-shield"></i> Trusted by 120+ community finance groups worldwide</p>
+            <div class="top-bar__cta">
+                <a href="tel:+11234567890"><i class="fas fa-phone"></i> +1 (123) 456-7890</a>
+                <a href="mailto:hello@roscacollective.com"><i class="fas fa-envelope"></i> hello@roscacollective.com</a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar--simple">
+        <div class="container navbar__content">
+            <a href="index.html" class="brand">
+                <span class="brand__icon"><i class="fas fa-circle-nodes"></i></span>
+                <span class="brand__name">ROSCA Collective</span>
+            </a>
+            <button class="navbar__toggle" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar__links" id="navMenu">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                <li><a class="nav-link" href="groups.html">Groups</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link nav-link--cta" id="loginBtn" href="auth.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="page page--padded">
+        <section class="page-hero">
+            <div class="container page-hero__content">
+                <div>
+                    <span class="badge">Community Directory</span>
+                    <h1>Explore live rotational savings circles.</h1>
+                    <p>Gain transparency into contribution cadences, rotation health, and payout history across your organization.</p>
+                </div>
+                <div class="page-hero__actions">
+                    <a class="btn btn--primary" href="auth.html"><i class="fas fa-circle-plus"></i> Launch your circle</a>
+                    <a class="btn btn--ghost" href="dashboard.html"><i class="fas fa-chart-line"></i> Visit coordinator dashboard</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section__header section__header--inline">
+                    <div>
+                        <span class="badge badge--soft">Filters</span>
+                        <h2>Find the right circle for your members</h2>
+                    </div>
+                    <button type="reset" form="groupFilters" class="link-button">Clear filters</button>
+                </div>
+
+                <form class="filters" id="groupFilters">
+                    <div class="filters__form">
+                        <div class="filters__field">
+                            <label for="filterStatus">Status</label>
+                            <select id="filterStatus" name="status">
+                                <option value="all">All statuses</option>
+                                <option value="active">Active</option>
+                                <option value="completed">Completed</option>
+                            </select>
+                        </div>
+                        <div class="filters__field">
+                            <label for="filterCadence">Rotation cadence</label>
+                            <select id="filterCadence" name="cadence">
+                                <option value="all">All cadences</option>
+                                <option value="weekly">Weekly</option>
+                                <option value="biweekly">Biweekly</option>
+                                <option value="monthly">Monthly</option>
+                            </select>
+                        </div>
+                    </div>
+                </form>
+
+                <div class="section__header" style="margin-top: 3rem;">
+                    <span class="badge badge--soft">Active circles</span>
+                    <h2>Shared ROSCA programs</h2>
+                    <p>Click any circle to review rotation history, payouts, and contribution trends.</p>
+                </div>
+
+                <div id="allGroupsList" class="grid grid--groups">
+                    <!-- Groups render here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer footer--simple">
+        <div class="container footer__bottom-content">
+            <p>&copy; <span id="copyrightYear"></span> ROSCA Collective. All rights reserved.</p>
+            <div class="footer__social">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="groupDetailModal">
+        <div class="modal__dialog modal__dialog--wide">
+            <button class="modal__close" data-close-modal="groupDetailModal"><i class="fas fa-xmark"></i></button>
+            <div id="groupDetailContent">
+                <!-- Populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

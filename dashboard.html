@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordinator Dashboard | ROSCA Collective</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-yH4Yv1a3I9pnGS8hi2+97wXNOBbI6wAOyEFr0lMSF+GDZCBoBPXaGNsq4CPGK/c/pX9nuS+wxYDj2GtuN2zYKw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="dashboard">
+    <header class="top-bar">
+        <div class="container top-bar__content">
+            <p><i class="fas fa-shield"></i> Trusted by 120+ community finance groups worldwide</p>
+            <div class="top-bar__cta">
+                <a href="tel:+11234567890"><i class="fas fa-phone"></i> +1 (123) 456-7890</a>
+                <a href="mailto:hello@roscacollective.com"><i class="fas fa-envelope"></i> hello@roscacollective.com</a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar--simple">
+        <div class="container navbar__content">
+            <a href="index.html" class="brand">
+                <span class="brand__icon"><i class="fas fa-circle-nodes"></i></span>
+                <span class="brand__name">ROSCA Collective</span>
+            </a>
+            <button class="navbar__toggle" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar__links" id="navMenu">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                <li><a class="nav-link" href="groups.html">Groups</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link nav-link--cta" id="loginBtn" href="auth.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-hero">
+            <div class="container page-hero__content">
+                <div>
+                    <span class="badge">Coordinator Workspace</span>
+                    <h1>Manage every rotation with clarity and confidence.</h1>
+                    <p>Track member contributions, automate payouts, and keep your community finance initiatives running on-time and on-target.</p>
+                </div>
+                <div class="page-hero__actions">
+                    <button type="button" class="btn btn--primary" id="createGroupBtn"><i class="fas fa-circle-plus"></i> New Savings Circle</button>
+                    <a class="btn btn--ghost" href="groups.html"><i class="fas fa-users"></i> View member experience</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section page--padded">
+            <div class="container">
+                <div id="authNotice" class="auth-notice hidden">
+                    <i class="fas fa-lock"></i>
+                    <div>
+                        <strong>Please log in to manage your groups.</strong>
+                        <p>Sign in or create an account to unlock coordinator tools.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <span class="stat-card__icon"><i class="fas fa-users"></i></span>
+                        <span class="stat-card__value" id="totalGroups">0</span>
+                        <span class="stat-card__label">Active Groups</span>
+                    </article>
+                    <article class="stat-card">
+                        <span class="stat-card__icon"><i class="fas fa-dollar-sign"></i></span>
+                        <span class="stat-card__value" id="totalSavings">₹0.00</span>
+                        <span class="stat-card__label">Total Savings to Date</span>
+                    </article>
+                    <article class="stat-card">
+                        <span class="stat-card__icon"><i class="fas fa-hand-holding-heart"></i></span>
+                        <span class="stat-card__value" id="pendingPayouts">0</span>
+                        <span class="stat-card__label">Pending Payouts</span>
+                    </article>
+                    <article class="stat-card">
+                        <span class="stat-card__icon"><i class="fas fa-flag-checkered"></i></span>
+                        <span class="stat-card__value" id="completedRotations">0</span>
+                        <span class="stat-card__label">Completed Rotations</span>
+                    </article>
+                </div>
+
+                <div class="section__header section__header--inline">
+                    <div>
+                        <span class="badge badge--soft">Your circles</span>
+                        <h2>Member activity at a glance</h2>
+                    </div>
+                    <button type="button" class="btn btn--light" id="createGroupBtnSecondary"><i class="fas fa-circle-plus"></i> Create group</button>
+                </div>
+
+                <div id="groupsList" class="grid grid--groups">
+                    <!-- My groups will render here -->
+                </div>
+
+                <div class="section__header" style="margin-top: 3rem;">
+                    <span class="badge badge--soft">All groups</span>
+                    <h2>Shared community circles directory</h2>
+                    <p>Browse every active rotation across your organization. Use filters to segment by schedule or performance.</p>
+                </div>
+
+                <div id="allGroupsList" class="grid grid--groups">
+                    <!-- All groups render here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer footer--simple">
+        <div class="container footer__bottom-content">
+            <p>&copy; <span id="copyrightYear"></span> ROSCA Collective. All rights reserved.</p>
+            <div class="footer__social">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="createGroupModal">
+        <div class="modal__dialog modal__dialog--wide">
+            <button class="modal__close" data-close-modal="createGroupModal"><i class="fas fa-xmark"></i></button>
+            <h2>Create a new savings circle</h2>
+            <p class="modal__subtitle">Define the cadence, contribution amount, and member count for your next rotation.</p>
+            <form class="form" id="createGroupForm">
+                <div class="form__grid">
+                    <div class="form-field">
+                        <label for="groupName">Group name</label>
+                        <input type="text" id="groupName" placeholder="e.g. Unity Builders" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="contributionAmount">Contribution amount (INR)</label>
+                        <input type="number" id="contributionAmount" min="1" placeholder="250" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="rotationPeriod">Rotation cadence</label>
+                        <select id="rotationPeriod" required>
+                            <option value="weekly">Weekly</option>
+                            <option value="biweekly">Biweekly</option>
+                            <option value="monthly">Monthly</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="groupSize">Number of members</label>
+                        <input type="number" id="groupSize" min="2" max="24" placeholder="12" required>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="groupDescription">Description</label>
+                    <textarea id="groupDescription" rows="4" placeholder="Share the circle's purpose, expectations, or onboarding details."></textarea>
+                </div>
+                <div class="form__actions">
+                    <button type="button" class="btn btn--light" data-close-modal="createGroupModal">Cancel</button>
+                    <button type="submit" class="btn btn--primary">Create group</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="groupDetailModal">
+        <div class="modal__dialog modal__dialog--wide">
+            <button class="modal__close" data-close-modal="groupDetailModal"><i class="fas fa-xmark"></i></button>
+            <div id="groupDetailContent">
+                <!-- Populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
